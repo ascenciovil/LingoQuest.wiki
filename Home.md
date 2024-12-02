@@ -12,3 +12,4 @@ The functions that this webpage will have, are the following:
 Also it is worth noting that we have been working on this website for some time and we will be posting next what we have been implementing for the lasts weeks, and the issues we had each one.
 
 Link to video presentation: https://youtu.be/B1Tn6_Zgbbs
+Link to website: https://quizzpp-2987b.web.app/dashboard
